@@ -1,7 +1,7 @@
 
 ---
 
-### ✅ `About.md`
+
 
 ```markdown
 # About TaskTrek
