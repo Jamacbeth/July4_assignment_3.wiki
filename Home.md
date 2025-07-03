@@ -2,15 +2,11 @@
 
 **TaskTrek** is an open-source task and productivity management tool built with simplicity and usability in mind. It allows individuals and small teams to organize their tasks, prioritize goals, and keep track of deadlines in a lightweight, intuitive interface.
 
----
-
 ## 📋 Description
 
 TaskTrek is designed for developers, designers, students, or anyone looking to manage tasks without the bloat of larger platforms. Inspired by minimal productivity apps and Kanban boards, it focuses on providing just the features you need to stay productive—nothing more, nothing less.
 
 Whether you're tracking a to-do list, building out a project board, or planning a study schedule, TaskTrek helps you keep everything on track.
-
----
 
 ## 📚 Table of Contents
 
@@ -21,8 +17,6 @@ Whether you're tracking a to-do list, building out a project board, or planning 
 - [Future Plans](#-future-plans)
 - [License](#-license)
 - [Notes](#-notes)
-
----
 
 ## 💻 Installation
 
@@ -57,13 +51,13 @@ Then open your browser and visit: http://localhost:3000
 🚀 Usage
 After launching the app:
 
-Click Add Task to create a new task.
+Click Add Task to create a new task
 
-Fill in details such as title, due date, and priority.
+Fill in details such as title, due date, and priority
 
-Move tasks between statuses as you work on them.
+Move tasks between statuses as you work on them
 
-Toggle between light and dark mode in the settings panel.
+Toggle between light and dark mode in the settings panel
 
 Note: Task data is currently saved in your browser. Cloud sync coming soon!
 
@@ -84,9 +78,9 @@ Push to your forked repo:
 
 bash
 git push origin feature-your-feature-name
-Open a pull request and describe your changes.
+Open a pull request and describe your changes
 
-Check the Issues tab for open feature requests or bugs.
+Check the Issues tab for open feature requests or bugs
 
 🧭 Future Plans
 Planned additions for upcoming releases:
