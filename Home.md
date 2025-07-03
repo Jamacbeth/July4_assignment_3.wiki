@@ -10,7 +10,7 @@ Whether you're tracking a to-do list, building out a project board, or planning 
 
 ## 📚 Table of Contents
 
-- [Installation](#-installation)
+- [INSTALLATION](#-installation)
 - [FEATURES](#features)
 - [USAGE](#usage)
 - [CONTRIBUTING](#contributing)
