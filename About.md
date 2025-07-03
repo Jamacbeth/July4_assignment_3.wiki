@@ -1,7 +1,7 @@
-About TaskTrek
-TaskTrek is a lightweight, open-source task management app built to help users stay organized and productive without overwhelming them with complex features or bloated interfaces.
+📘 About TaskTrek
+TaskTrek is a lightweight, open-source task management app built to help users stay organized and productive without being overwhelmed by complex features or bloated interfaces.
 
-Created as part of a version control and collaboration course, TaskTrek combines UI/UX best practices with hands-on development in modern front-end technologies. Its goal is to deliver a simple yet effective tool for tracking tasks, setting priorities, and managing progress visually.
+Created as part of a version control and collaboration course, TaskTrek applies UI/UX best practices through hands-on development in modern front-end technologies. Its goal is to provide a simple yet effective tool for tracking tasks, setting priorities, and visualizing progress.
 
 🎯 Project Goals
 Build a clean, intuitive interface for task tracking
@@ -12,43 +12,43 @@ Demonstrate collaboration through open-source workflows
 
 Apply UI/UX design principles learned in prior coursework
 
-Expand on front-end development fundamentals using tools like HTML, CSS, and JavaScript
+Expand on front-end fundamentals using HTML, CSS, and JavaScript
 
 💡 Why TaskTrek?
-Many productivity tools are overly complex, expensive, or geared toward enterprise users. TaskTrek is:
+Many productivity tools are overly complex, expensive, or enterprise-oriented. TaskTrek is:
 
-Free & Open Source: You control the code and how it works
+Free & Open Source – full control of the codebase
 
-Beginner-Friendly: Clean layout, easy to navigate, and great for learning GitHub workflows
+Beginner-Friendly – simple layout, easy navigation, perfect for learning GitHub workflows
 
-Focused: No unnecessary features—just tasks, priorities, and progress
+Focused – no bloat, just tasks, priorities, and progress
 
-Expandable: Designed so that features can be added later (e.g., Kanban boards, tagging, sync)
+Expandable – features like tagging, sync, and Kanban boards can be added as needed
 
 🛠 Technologies Used
 HTML5 + CSS3
 
-JavaScript (Vanilla or framework-based, depending on version)
+JavaScript (vanilla or framework-based)
 
 Git + GitHub for version control
 
-Markdown for documentation and planning
+Markdown for planning and documentation
 
-Future versions may include React, Node.js, PHP, or MySQL depending on the developer's learning track.
+Future versions may include React, Node.js, PHP, or MySQL depending on developer learning goals.
 
 🙋 Who Is This For?
 Students learning Git, GitHub, or web development
 
 Designers transitioning into development
 
-Anyone needing a simple task-tracking app
+Anyone needing a simple, customizable task-tracking app
 
-Contributors looking for an approachable open-source project
+Contributors looking for an open-source project to grow with
 
 📈 Project Status
-TaskTrek is currently in early development. Initial features are being prototyped, with future updates planned to expand functionality and improve design based on user feedback.
+TaskTrek is currently in early development. Features are being prototyped and refined, with future enhancements planned based on user feedback.
 
 📣 Get Involved
-Have ideas, feedback, or want to contribute? Check out the Contributing page or open an issue in the main repository.
+Have ideas or feedback? Want to contribute? Check out the Contributing page or open an issue in the main repository.
 
-Built with learning, creativity, and simplicity in mind.
+✨ Built with learning, creativity, and simplicity in mind.
