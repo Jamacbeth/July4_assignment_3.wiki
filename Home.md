@@ -36,6 +36,7 @@ npm start
 Then open your browser and visit: http://localhost:3000
 
 FEATURES
+
 ✅ Create, edit, and delete tasks
 
 ✅ Assign due dates and status (To Do, In Progress, Done)
@@ -49,6 +50,7 @@ FEATURES
 🛠️ Simple drag-and-drop Kanban board (coming soon)
 
 USAGE
+
 After launching the app:
 
 Click Add Task to create a new task
@@ -62,6 +64,7 @@ Toggle between light and dark mode in the settings panel
 Note: Task data is currently saved in your browser. Cloud sync coming soon!
 
 CONTRIBUTING
+
 We welcome contributions! Here's how to get started:
 
 Fork this repo
@@ -98,6 +101,9 @@ Mobile-first design upgrades
 Export/import task data (CSV/JSON)
 
 LICENSE
+
 This project is licensed under the MIT License.
 
 NOTES
+
+TaskTrek was created as part of a version control and collaboration course. It’s intended as both a learning tool and a real-world showcase of working with GitHub and open-source development workflows.
