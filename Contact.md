@@ -40,7 +40,6 @@ You can also:
 If you'd like to reach the creator of TaskTrek:
 
 - GitHub: [@Jamacbeth](https://github.com/Jamacbeth)
-- *(You can also add email, LinkedIn, or a portfolio site here if you're comfortable)*
 
 ---
 
